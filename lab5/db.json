@@ -1,0 +1,36 @@
+{
+  "contacts": [
+    {
+      "id": "1",
+      "label": "Адрес",
+      "value": "г. Самара, ул. Кофейная, д. 12"
+    },
+    {
+      "id": "2",
+      "label": "Телефон",
+      "value": "+7 (495) 123-45-67"
+    },
+    {
+      "id": "3",
+      "label": "E-mail",
+      "value": "hello@aromat-coffee.ru"
+    },
+    {
+      "id": "4",
+      "label": "Часы работы",
+      "value": "Ежедневно с 08:00 до 22:00"
+    }
+  ],
+  "requests": [
+    {
+      "name": "Анна",
+      "email": "el300930@yandex.ru",
+      "topic": "feedback",
+      "message": "Сообщение 1",
+      "consent": true,
+      "createdAt": "2026-12-07T19:12:55.048Z",
+      "id": "NeVs4Vj8P8g"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
